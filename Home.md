@@ -28,8 +28,6 @@ class role(models.model)
 class oe(models.Model):
     shortname = models.CharField(max_length=8)            # UAK
 
-# Ich lasse mal den Rest weg
-
 Jetzt möchte ich 4 Einzelmasken haben für die einzelnen Tabellen und 3, um die Zuordnung von
 -	Nutzer zu oe, 
 -	Nutzer zu Rolle und 
